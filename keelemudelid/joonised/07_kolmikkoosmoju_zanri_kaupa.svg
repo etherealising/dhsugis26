@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760">
+<rect width="1240" height="760" fill="#ffffff"/>
+<text x="32.0" y="36.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" >7. Kolmikkoosmõju [vanus × tekstitüüp × keeletase]: seos vanusega eri žanrite sees</text>
+<text x="32.0" y="60.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="start" >Log-lineaarne kolmikinteraktsioon G^2 = 206.1 (p &lt; 1e-15): vanuse mõju keeletasemele ei ole kõigis tekstitüüpides ühesugune (täielik valim, N = 3 634)</text>
+<line x1="32" y1="72.0" x2="1208" y2="72.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="32" y="86" width="12" height="12" rx="2" fill="#e08e0b"/>
+<text x="50.0" y="96.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" >A-tase (%)</text>
+<rect x="177" y="86" width="12" height="12" rx="2" fill="#2563eb"/>
+<text x="195.0" y="96.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" >B-tase (%)</text>
+<rect x="322" y="86" width="12" height="12" rx="2" fill="#059669"/>
+<text x="340.0" y="96.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" >C-tase (%)</text>
+<rect x="32" y="112" width="382" height="192" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="44.0" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >essee (N = 1610)</text>
+<text x="402.0" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c" text-anchor="end" >rho = -0.14 | H = 56.0</text>
+<text x="44.0" y="150.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >Negatiivne trend (perm. p = 0.000999)</text>
+<line x1="72" y1="272.0" x2="392" y2="272.0" stroke="#e2e8f0"/>
+<text x="66.0" y="275.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >0%</text>
+<line x1="72" y1="218.0" x2="392" y2="218.0" stroke="#e2e8f0"/>
+<text x="66.0" y="221.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >50%</text>
+<line x1="72" y1="164.0" x2="392" y2="164.0" stroke="#e2e8f0"/>
+<text x="66.0" y="167.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >100%</text>
+<text x="112.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="112.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=176</text>
+<rect x="94.0" y="249.3" width="36" height="22.7" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="94.0" y="186.1" width="36" height="63.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="94.0" y="164.0" width="36" height="22.1" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="192.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="192.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=1196</text>
+<rect x="174.0" y="224.1" width="36" height="47.9" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="174.0" y="171.7" width="36" height="52.5" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="174.0" y="164.0" width="36" height="7.7" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="272.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="272.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=187</text>
+<rect x="254.0" y="216.6" width="36" height="55.4" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="254.0" y="171.5" width="36" height="45.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="254.0" y="164.0" width="36" height="7.5" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="352.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="352.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=51</text>
+<rect x="334.0" y="238.1" width="36" height="33.9" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="334.0" y="170.4" width="36" height="67.8" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="334.0" y="164.0" width="36" height="6.4" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="429" y="112" width="382" height="192" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="441.0" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >vastkys (N = 495)</text>
+<text x="799.0" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8" text-anchor="end" >rho = +0.00 | H = 43.2</text>
+<text x="441.0" y="150.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >Mittemonotoonne (tipp 19–26) (perm. p = 0.929071)</text>
+<line x1="469" y1="272.0" x2="789" y2="272.0" stroke="#e2e8f0"/>
+<text x="463.0" y="275.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >0%</text>
+<line x1="469" y1="218.0" x2="789" y2="218.0" stroke="#e2e8f0"/>
+<text x="463.0" y="221.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >50%</text>
+<line x1="469" y1="164.0" x2="789" y2="164.0" stroke="#e2e8f0"/>
+<text x="463.0" y="167.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >100%</text>
+<text x="509.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="509.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=118</text>
+<rect x="491.0" y="256.4" width="36" height="15.6" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="491.0" y="185.1" width="36" height="71.4" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="491.0" y="164.0" width="36" height="21.1" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="589.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="589.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=348</text>
+<rect x="571.0" y="262.4" width="36" height="9.6" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="571.0" y="203.4" width="36" height="59.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="571.0" y="164.0" width="36" height="39.4" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="669.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="669.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=27</text>
+<rect x="651.0" y="208.0" width="36" height="64.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="651.0" y="176.0" width="36" height="32.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="651.0" y="164.0" width="36" height="12.0" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="749.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="749.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=2</text>
+<rect x="731.0" y="164.0" width="36" height="108.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="826" y="112" width="382" height="192" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="838.0" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >muu (N = 461)</text>
+<text x="1196.0" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8" text-anchor="end" >rho = -0.06 | H = 4.0</text>
+<text x="838.0" y="150.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >Nõrk / ebaühtlane (perm. p = 0.242757)</text>
+<line x1="866" y1="272.0" x2="1186" y2="272.0" stroke="#e2e8f0"/>
+<text x="860.0" y="275.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >0%</text>
+<line x1="866" y1="218.0" x2="1186" y2="218.0" stroke="#e2e8f0"/>
+<text x="860.0" y="221.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >50%</text>
+<line x1="866" y1="164.0" x2="1186" y2="164.0" stroke="#e2e8f0"/>
+<text x="860.0" y="167.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >100%</text>
+<text x="906.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="906.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=69</text>
+<rect x="888.0" y="232.9" width="36" height="39.1" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="888.0" y="200.0" width="36" height="32.9" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="888.0" y="164.0" width="36" height="36.0" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="986.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="986.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=341</text>
+<rect x="968.0" y="240.0" width="36" height="32.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="968.0" y="175.1" width="36" height="64.9" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="968.0" y="164.0" width="36" height="11.1" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="1066.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="1066.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=44</text>
+<rect x="1048.0" y="222.9" width="36" height="49.1" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="1048.0" y="188.5" width="36" height="34.4" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="1048.0" y="164.0" width="36" height="24.5" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="1146.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="1146.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=7</text>
+<rect x="1128.0" y="241.1" width="36" height="30.9" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="1128.0" y="210.3" width="36" height="30.9" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="1128.0" y="164.0" width="36" height="46.3" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="32" y="320" width="382" height="192" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="44.0" y="342.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >isikiri (N = 317)</text>
+<text x="402.0" y="342.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c" text-anchor="end" >rho = -0.26 | H = 26.9</text>
+<text x="44.0" y="358.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >Negatiivne trend (perm. p = 0.000999)</text>
+<line x1="72" y1="480.0" x2="392" y2="480.0" stroke="#e2e8f0"/>
+<text x="66.0" y="483.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >0%</text>
+<line x1="72" y1="426.0" x2="392" y2="426.0" stroke="#e2e8f0"/>
+<text x="66.0" y="429.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >50%</text>
+<line x1="72" y1="372.0" x2="392" y2="372.0" stroke="#e2e8f0"/>
+<text x="66.0" y="375.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >100%</text>
+<text x="112.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="112.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=27</text>
+<rect x="94.0" y="400.0" width="36" height="80.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="94.0" y="380.0" width="36" height="20.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="94.0" y="372.0" width="36" height="8.0" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="192.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="192.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=162</text>
+<rect x="174.0" y="406.0" width="36" height="74.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="174.0" y="372.0" width="36" height="34.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<text x="272.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="272.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=82</text>
+<rect x="254.0" y="379.9" width="36" height="100.1" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="254.0" y="373.3" width="36" height="6.6" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="254.0" y="372.0" width="36" height="1.3" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="352.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="352.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=46</text>
+<rect x="334.0" y="376.7" width="36" height="103.3" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="334.0" y="374.3" width="36" height="2.3" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="334.0" y="372.0" width="36" height="2.3" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="429" y="320" width="382" height="192" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="441.0" y="342.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >harjutus (N = 221)</text>
+<text x="799.0" y="342.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#047857" text-anchor="end" >rho = +0.14 | H = 6.6</text>
+<text x="441.0" y="358.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >Nõrk positiivne trend (perm. p = 0.037962)</text>
+<line x1="469" y1="480.0" x2="789" y2="480.0" stroke="#e2e8f0"/>
+<text x="463.0" y="483.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >0%</text>
+<line x1="469" y1="426.0" x2="789" y2="426.0" stroke="#e2e8f0"/>
+<text x="463.0" y="429.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >50%</text>
+<line x1="469" y1="372.0" x2="789" y2="372.0" stroke="#e2e8f0"/>
+<text x="463.0" y="375.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >100%</text>
+<text x="509.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="509.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=12</text>
+<rect x="491.0" y="399.0" width="36" height="81.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="491.0" y="372.0" width="36" height="27.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<text x="589.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="589.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=176</text>
+<rect x="571.0" y="392.9" width="36" height="87.1" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="571.0" y="373.2" width="36" height="19.6" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="571.0" y="372.0" width="36" height="1.2" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="669.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="669.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=31</text>
+<rect x="651.0" y="413.8" width="36" height="66.2" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="651.0" y="375.5" width="36" height="38.3" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="651.0" y="372.0" width="36" height="3.5" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="749.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="749.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=2</text>
+<rect x="731.0" y="426.0" width="36" height="54.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="731.0" y="372.0" width="36" height="54.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="826" y="320" width="382" height="192" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="838.0" y="342.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >amtkiri (N = 161)</text>
+<text x="1196.0" y="342.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c" text-anchor="end" >rho = -0.34 | H = 21.0</text>
+<text x="838.0" y="358.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >Tugev negatiivne trend (perm. p = 0.000999)</text>
+<line x1="866" y1="480.0" x2="1186" y2="480.0" stroke="#e2e8f0"/>
+<text x="860.0" y="483.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >0%</text>
+<line x1="866" y1="426.0" x2="1186" y2="426.0" stroke="#e2e8f0"/>
+<text x="860.0" y="429.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >50%</text>
+<line x1="866" y1="372.0" x2="1186" y2="372.0" stroke="#e2e8f0"/>
+<text x="860.0" y="375.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >100%</text>
+<text x="906.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="906.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=38</text>
+<rect x="888.0" y="474.3" width="36" height="5.7" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="888.0" y="400.4" width="36" height="73.9" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="888.0" y="372.0" width="36" height="28.4" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="986.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="986.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=84</text>
+<rect x="968.0" y="436.3" width="36" height="43.7" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="968.0" y="386.1" width="36" height="50.1" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="968.0" y="372.0" width="36" height="14.1" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="1066.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="1066.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=39</text>
+<rect x="1048.0" y="430.2" width="36" height="49.8" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="1048.0" y="374.8" width="36" height="55.4" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="1048.0" y="372.0" width="36" height="2.8" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="1146.0" y="494.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="1146.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=0</text>
+<text x="1146.0" y="426.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="middle" >—</text>
+<rect x="32" y="528" width="382" height="192" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="44.0" y="550.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >tolge (N = 66)</text>
+<text x="402.0" y="550.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c" text-anchor="end" >rho = -0.25 | H = 4.0</text>
+<text x="44.0" y="566.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >Negatiivne suund (perm. p = 0.096903)</text>
+<line x1="72" y1="688.0" x2="392" y2="688.0" stroke="#e2e8f0"/>
+<text x="66.0" y="691.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >0%</text>
+<line x1="72" y1="634.0" x2="392" y2="634.0" stroke="#e2e8f0"/>
+<text x="66.0" y="637.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >50%</text>
+<line x1="72" y1="580.0" x2="392" y2="580.0" stroke="#e2e8f0"/>
+<text x="66.0" y="583.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >100%</text>
+<text x="112.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="112.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=0</text>
+<text x="112.0" y="634.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="middle" >—</text>
+<text x="192.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="192.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=63</text>
+<rect x="174.0" y="670.9" width="36" height="17.1" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="174.0" y="592.0" width="36" height="78.9" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="174.0" y="580.0" width="36" height="12.0" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="272.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="272.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=3</text>
+<rect x="254.0" y="616.0" width="36" height="72.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="254.0" y="580.0" width="36" height="36.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<text x="352.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="352.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=0</text>
+<text x="352.0" y="634.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="middle" >—</text>
+<rect x="429" y="528" width="382" height="192" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="441.0" y="550.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >analyys (N = 56)</text>
+<text x="799.0" y="550.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#047857" text-anchor="end" >rho = +0.19 | H = 3.4</text>
+<text x="441.0" y="566.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >Positiivne suund (väike N) (perm. p = 0.159840)</text>
+<line x1="469" y1="688.0" x2="789" y2="688.0" stroke="#e2e8f0"/>
+<text x="463.0" y="691.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >0%</text>
+<line x1="469" y1="634.0" x2="789" y2="634.0" stroke="#e2e8f0"/>
+<text x="463.0" y="637.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >50%</text>
+<line x1="469" y1="580.0" x2="789" y2="580.0" stroke="#e2e8f0"/>
+<text x="463.0" y="583.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >100%</text>
+<text x="509.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="509.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=6</text>
+<rect x="491.0" y="580.0" width="36" height="108.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<text x="589.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="589.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=45</text>
+<rect x="571.0" y="683.2" width="36" height="4.8" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="571.0" y="628.0" width="36" height="55.2" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="571.0" y="580.0" width="36" height="48.0" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="669.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="669.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=5</text>
+<rect x="651.0" y="623.2" width="36" height="64.8" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="651.0" y="580.0" width="36" height="43.2" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="749.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="749.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=0</text>
+<text x="749.0" y="634.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="middle" >—</text>
+<rect x="826" y="528" width="382" height="192" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="838.0" y="550.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" >ymberjutustus (N = 36)</text>
+<text x="1196.0" y="550.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c" text-anchor="end" >rho = -0.69 | H = 17.3</text>
+<text x="838.0" y="566.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >Tugev negatiivne trend (perm. p = 0.000999)</text>
+<line x1="866" y1="688.0" x2="1186" y2="688.0" stroke="#e2e8f0"/>
+<text x="860.0" y="691.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >0%</text>
+<line x1="866" y1="634.0" x2="1186" y2="634.0" stroke="#e2e8f0"/>
+<text x="860.0" y="637.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >50%</text>
+<line x1="866" y1="580.0" x2="1186" y2="580.0" stroke="#e2e8f0"/>
+<text x="860.0" y="583.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="end" >100%</text>
+<text x="906.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="906.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=0</text>
+<text x="906.0" y="634.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="middle" >—</text>
+<text x="986.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="986.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=12</text>
+<rect x="968.0" y="670.0" width="36" height="18.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="968.0" y="589.0" width="36" height="81.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="968.0" y="580.0" width="36" height="9.0" fill="#059669" stroke="#ffffff" stroke-width="0.7"/>
+<text x="1066.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="1066.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=22</text>
+<rect x="1048.0" y="594.7" width="36" height="93.3" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="1048.0" y="580.0" width="36" height="14.7" fill="#2563eb" stroke="#ffffff" stroke-width="0.7"/>
+<text x="1146.0" y="702.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="1146.0" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="normal" fill="#475569" text-anchor="middle" >n=2</text>
+<rect x="1128.0" y="580.0" width="36" height="108.0" fill="#e08e0b" stroke="#ffffff" stroke-width="0.7"/>
+<line x1="32" y1="726" x2="1208" y2="726" stroke="#e2e8f0" stroke-width="1"/>
+<text x="32.0" y="746.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >Märkus: `arvamuslugu` (100% C2) ja `referaat` (ainult `kuni26`) jäeti paneelidest välja. Paneel `vastkys` selgitab, miks rho ~ 0 on eksitav: 19–26 a tipnevad C-tasemel (36.5%), 27+ langevad A-tasemele.</text>
+</svg>

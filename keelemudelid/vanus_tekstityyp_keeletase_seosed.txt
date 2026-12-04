@@ -1,0 +1,275 @@
+====================================================================================
+EESTI KEELE KORPUSE DOKUMENTIDE METAAANDMETE STATISTILINE ANALÜÜS
+Seosed tunnuste `vanus`, `tekstityyp` ja `keeletase` vahel
+Allikas: dokmeta.txt (https://www.tlu.ee/~jaagup/andmed/keel/korpus/dokmeta.txt)
+====================================================================================
+
+1. ANDMESTIKU KATVUS, PUUDUVAD ANDMED JA ALAMKORPUSTE KOOSSEIS
+------------------------------------------------------------------------------------
+Kogutabeli maht:                   12724 rida (13 veergu)
+Kehtiv `vanus`:                     3928 ( 30.9%)
+Kehtiv `tekstityyp`:                4361 ( 34.3%)
+Kehtiv `keeletase`:                 4064 ( 31.9%)
+Paarikaupa täielikud (vanus+tase):  3714 ( 29.2%)
+Paarikaupa täielikud (vanus+tüüp):  3847 ( 30.2%)
+Paarikaupa täielikud (tüüp+tase):   3639 ( 28.6%)
+Kõik 3 tunnust täielikud (V+T+K):   3634 ( 28.6%)
+
+Täieliku kolmikvalimi (N = 3 634) jaotus alamkorpuste (`korpus`) lõikes:
+  - clWmOIrLa : koguandmestikus  8110, täielikke V+T+K     0 (  0.0%), sh emakeel='eesti': 0
+  - cFOoRQekA : koguandmestikus  3612, täielikke V+T+K  3368 ( 93.2%), sh emakeel='eesti': 47
+  - cgSRJPKTr : koguandmestikus   379, täielikke V+T+K     0 (  0.0%), sh emakeel='eesti': 0
+  - cZjHWUPtD : koguandmestikus   314, täielikke V+T+K     0 (  0.0%), sh emakeel='eesti': 0
+  - cYDRkpymb : koguandmestikus   189, täielikke V+T+K   181 ( 95.8%), sh emakeel='eesti': 175
+  - cFqPphvYi : koguandmestikus    76, täielikke V+T+K    64 ( 84.2%), sh emakeel='eesti': 0
+  - cwUSEqQLt : koguandmestikus    34, täielikke V+T+K    21 ( 61.8%), sh emakeel='eesti': 0
+  - cwUprXCTL : koguandmestikus    10, täielikke V+T+K     0 (  0.0%), sh emakeel='eesti': 0
+
+KRIITILINE METODOLOOGILINE TÄHELEPANEK:
+  1) Suurim alamkorpus `clWmOIrLa` (8 110 rida) ei sisalda täielikke V+T+K
+     kombinatsioone; 92.7% täisvalimist pärineb korpusest `cFOoRQekA` (3 368 rida).
+  2) Alamkorpus `cYDRkpymb` (181 täisvaatlust) koosneb peaaegu täielikult
+     eesti emakeelega autoritest (175/181) ja C2-taseme arvamuslugudest (179/181).
+     Seetõttu tehakse allpool lisaks koguvalimile ka tundlikkusanalüüs ilma
+     korpuseta `cYDRkpymb` (õppijakeskne alamvalim N = 3 453) ning ilma
+     eesti emakeelega kirjutajateta (N = 3 412).
+
+2. KAHEMÕÕTMELISED SEOSED (BIVARIAATNE STATISTIKA)
+------------------------------------------------------------------------------------
+2.1. VANUS x KEELETASE (koondtasemed A, B, C; kogu paarikaupa valim, N = 3 714)
+  Risttabel (sagedused, sulgudes reaprotsent ja kohandatud jääk z_ij):
+  Vanus      |                   A |                   B |                   C |  Kokku
+  --------------------------------------------------------------------------------
+  kuni18     |  175 (34.2%, z= -2.7) |  242 (47.4%, z= +1.8) |   94 (18.4%, z= +1.1) |    511
+  kuni26     |  964 (38.9%, z= -1.3) | 1198 (48.3%, z= +8.3) |  316 (12.8%, z= -9.3) |   2478
+  kuni40     |  266 (54.8%, z= +7.3) |  143 (29.5%, z= -6.7) |   76 (15.7%, z= -0.7) |    485
+  41plus     |   67 (27.9%, z= -3.8) |   36 (15.0%, z= -9.2) |  137 (57.1%, z=+17.3) |    240
+
+  Pearson chi^2 = 379.89 (df = 6, p = < 1e-15)
+  Tõepäramäär G^2 = 307.55 (p = < 1e-15)
+  Monte Carlo permutatsiooni p (10 000 kordust) = 1.00e-04
+  Craméri V = 0.2261 | Korrigeeritud V_corr = 0.2244 | Tschuprowi T = 0.2043
+  Järjestuskorrelatsioon: Spearmani rho = +0.0076, Kendalli tau_b = +0.0043, Goodmani-Kruskali gamma = +0.0073 (perm. p = 0.646271)
+  Kruskal-Wallise H = 137.02 (df = 3, p = < 1e-15, epsilon^2 = 0.0369)
+  Infoteooria: I(V;K) = 0.0597 bitti | Theili U(K|V) = 0.0403 | U(V|K) = 0.0420
+  -> Märkus: koguvalimis on `41plus` rühmas tugev C-taseme tipp (z = +17.3, 57.1%),
+     kuid järgmises punktis näeme, et see on põhjustatud alamkorpusest `cYDRkpymb`!
+
+2.1b. VANUS x KEELETASE täpsel 9-tasemelisel skaalal (A, A1, A2, B, B1, B2, C, C1, C2; N = 3 714)
+  Pearson chi^2 = 1638.57 (df = 24, p = < 1e-15, Monte Carlo p = 1.00e-04)
+  Craméri V = 0.3835 | Korrigeeritud V_corr = 0.3808 | Theili U(K|V) = 0.0776
+  Oodatava sagedusega < 5 lahtreid: 4 / 36 (mistõttu Monte Carlo test on oluline)
+  Alatasemetega alamvalim (A1–C2 täpsusega märgendatud, N = 824):
+    Spearmani rho = +0.4503, Kendalli tau_b = +0.3617, gamma = +0.4787 (perm. p = 0.000200)
+    Kruskal-Wallise H = 308.60 (p = < 1e-15, epsilon^2 = 0.3750)
+
+2.1c. VANUS x KEELETASE ilma korpuseta `cYDRkpymb` (õppijad, N = 3 533 paarikaupa)
+  Vanus      |                   A |                   B |                   C |  Kokku
+  --------------------------------------------------------------------------------
+  kuni18     |  175 (34.2%, z= -3.7) |  242 (47.4%, z= +0.8) |   94 (18.4%, z= +4.3) |    511
+  kuni26     |  964 (39.0%, z= -5.0) | 1198 (48.4%, z= +4.7) |  312 (12.6%, z= +0.3) |   2474
+  kuni40     |  266 (60.5%, z= +8.5) |  143 (32.5%, z= -6.0) |   31 ( 7.0%, z= -3.7) |    440
+  41plus     |   67 (62.0%, z= +4.4) |   36 (33.3%, z= -2.6) |    5 ( 4.6%, z= -2.5) |    108
+
+  Pearson chi^2 = 113.78 (df = 6, p = < 1e-15, MC p = 1.00e-04)
+  Craméri V = 0.1269 | Korrigeeritud V_corr = 0.1235
+  Järjestuskorrelatsioon: Spearmani rho = -0.1592, Kendalli tau_b = -0.1470, gamma = -0.2737 (perm. p = 0.000200)
+  Kruskal-Wallise H = 104.35 (p = < 1e-15, epsilon^2 = 0.0295)
+  -> PÕHITULEMUS (Simpsoni paradoks): Kui eemaldada `cYDRkpymb`, pöördub seos
+     selgelt NEGATIIVSEKS (rho = -0.1592): vanematel õppijatel on A-taseme
+     osakaal kõrgeim (`41plus` 62.0%, `kuni40` 60.5%) ja noorematel enam B/C-taset (`kuni18` 65.8% B+C).
+
+2.2. VANUS x TEKSTITÜÜP (paarikaupa täielik valim, N = 3 847)
+  Pearson chi^2 = 1881.16 (df = 33, p = < 1e-15, MC p = 1.00e-04)
+  Tõepäramäär G^2 = 1170.57 (p = < 1e-15)
+  Craméri V = 0.4037 | Korrigeeritud V_corr = 0.4003 | Tschuprowi T = 0.2918
+  Infoteooria: I(V;T) = 0.2195 bitti | U(T|V) = 0.0864 | U(V|T) = 0.1528
+  Suurimad standardiseeritud jäägid (|z| > 3.29; Bonferroni lävi p<0.001):
+    - 41plus  x arvamuslugu   : obs= 131, oodatav=  11.3, z=+37.72 (ÜLEesindatud)
+    - kuni26  x arvamuslugu   : obs=   4, oodatav= 118.7, z=-18.47 (ALAesindatud)
+    - kuni40  x ymberjutustus : obs=  22, oodatav=   4.6, z= +8.78 (ÜLEesindatud)
+    - 41plus  x essee         : obs=  51, oodatav= 111.1, z= -8.03 (ALAesindatud)
+    - kuni40  x isikiri       : obs=  82, oodatav=  40.3, z= +7.35 (ÜLEesindatud)
+    - 41plus  x isikiri       : obs=  46, oodatav=  19.9, z= +6.30 (ÜLEesindatud)
+    - kuni26  x isikiri       : obs= 162, oodatav= 209.6, z= -5.88 (ALAesindatud)
+    - kuni18  x arvamuslugu   : obs=   0, oodatav=  27.3, z= -5.81 (ALAesindatud)
+    - kuni18  x vastkys       : obs= 118, oodatav=  75.0, z= +5.77 (ÜLEesindatud)
+    - 41plus  x vastkys       : obs=   2, oodatav=  31.0, z= -5.76 (ALAesindatud)
+    - kuni26  x tolge         : obs=  70, oodatav=  48.1, z= +5.45 (ÜLEesindatud)
+    - kuni26  x harjutus      : obs= 202, oodatav= 162.8, z= +5.44 (ÜLEesindatud)
+
+2.3. TEKSTITÜÜP x KEELETASE (koondtasemed A, B, C; paarikaupa valim, N = 3 639)
+  Tekstitüüp     |              A |              B |              C |  Kokku | Keskm.astak
+  ------------------------------------------------------------------------------------
+  amtkiri        |     54 (33.5%) |     85 (52.8%) |     22 (13.7%) |    161 |      1858.8
+  analyys        |      2 ( 3.6%) |     32 (57.1%) |     22 (39.3%) |     56 |      2596.4
+  arvamuslugu    |      0 ( 0.0%) |      0 ( 0.0%) |   182 (100.0%) |    182 |      3327.5
+  batoo          |      1 (25.0%) |      0 ( 0.0%) |      3 (75.0%) |      4 |      2671.8
+  essee          |    680 (42.2%) |    795 (49.3%) |    137 ( 8.5%) |   1612 |      1670.9
+  harjutus       |    171 (77.4%) |     47 (21.3%) |      3 ( 1.4%) |    221 |      1060.7
+  isikiri        |    251 (79.2%) |     62 (19.6%) |      4 ( 1.3%) |    317 |      1032.4
+  muu            |    148 (32.1%) |    242 (52.5%) |     71 (15.4%) |    461 |      1899.8
+  referaat       |      0 ( 0.0%) |      9 (32.1%) |     19 (67.9%) |     28 |      2968.9
+  tolge          |     12 (18.2%) |     47 (71.2%) |      7 (10.6%) |     66 |      2056.2
+  vastkys        |     66 (13.3%) |    276 (55.8%) |    153 (30.9%) |    495 |      2355.8
+  ymberjutustus  |     23 (63.9%) |     12 (33.3%) |      1 ( 2.8%) |     36 |      1279.9
+
+  Pearson chi^2 = 1633.40 (df = 22, p = < 1e-15, MC p = 1.00e-04)
+  Tõepäramäär G^2 = 1450.58 (p = < 1e-15)
+  Craméri V = 0.4737 | Korrigeeritud V_corr = 0.4707 | Tschuprowi T = 0.3093
+  Kruskal-Wallise H = 1071.65 (df = 11, p = < 1e-15, epsilon^2 = 0.2946)
+  Infoteooria: I(T;K) = 0.2875 bitti | U(K|T) = 0.1934 | U(T|K) = 0.1112
+  Ilma `cYDRkpymb`-ta (N = 3455): chi^2 = 768.28 (df = 20, p = < 1e-15), Craméri V = 0.3334, V_corr = 0.3292, Kruskal-Wallise epsilon^2 = 0.1915
+  -> Järeldus: tekstitüüp selgitab keeletaseme varieeruvusest oluliselt rohkem
+     (V_corr = 0.3292–0.4707, epsilon^2 = 0.1915–0.2946, U(K|T) = 0.1118–0.1934)
+     kui vanus (V_corr = 0.1235–0.2244, epsilon^2 = 0.0295–0.0369).
+
+3. KOLMEMÕÕTMELINE HIERARHILINE LOG-LINEAARNE MUDELDAMINE (IPF)
+------------------------------------------------------------------------------------
+Eesmärk: testida tinglikku sõltumatust ja kolmikinteraktsiooni [VTK]
+üheaegselt kõigi kolme tunnuse vahel täielikul valimil.
+
+3.1. Kogu täielik valim (N = 3634, tabel 4 x 11 x 3 = 132 lahtrit):
+  Harvad žanrid (< 30 rida) koondatud: jah -> muu_vaike
+  Mudel                               |       G^2 | df_nom |      p_nom |  AIC(G^2) |  BIC(G^2)
+  ----------------------------------------------------------------------------------------
+  [V][T][K] (täielik sõltumatus)      |   2842.03 |    116 |    < 1e-15 |    2874.0 |    2973.2
+  [VT][K] (K sõltumatu V,T-st)        |   1702.87 |     86 |    < 1e-15 |    1794.9 |    2080.0
+  [VK][T] (T sõltumatu V,K-st)        |   2499.09 |    110 |    < 1e-15 |    2543.1 |    2679.5
+  [TK][V] (V sõltumatu T,K-st)        |   1409.02 |     96 |    < 1e-15 |    1481.0 |    1704.1
+  [VT][TK] (V ja K sõltumatud | T)    |    269.85 |     66 |    < 1e-15 |     401.9 |     810.9
+  [VK][TK] (V ja T sõltumatud | K)    |   1066.08 |     90 |    < 1e-15 |    1150.1 |    1410.4
+  [VT][VK] (T ja K sõltumatud | V)    |   1359.93 |     80 |    < 1e-15 |    1463.9 |    1786.2
+  [VT][VK][TK] (kõik paarismõjud)     |    206.08 |     60 |    < 1e-15 |     350.1 |     796.3
+  [VTK] (küllastunud mudel)           |      0.00 |      0 |          - |     264.0 |    1082.1
+
+  Pesastatud osaliste seoste testid (Delta G^2 eelmise kahe mudeli vahel):
+    - Osaline VK (vanus x tase | tekstitüüp):  Delta G^2 =   63.77, df =  6, p = 7.69e-12
+    - Osaline TK (tüüp x tase  | vanus):       Delta G^2 = 1153.85, df = 20, p = < 1e-15
+    - Osaline VT (vanus x tüüp | keeletase):   Delta G^2 =  860.00, df = 30, p = < 1e-15
+    - Kolmikmõju [VTK] ([VT][VK][TK] vs küllastunud): G^2 = 206.08, df_nom = 60 (df_eff = 27), p_eff = < 1e-15
+
+3.2. Õppijate alamvalim (ilma `cYDRkpymb`-ta) (N = 3453, tabel 4 x 10 x 3 = 120 lahtrit):
+  Harvad žanrid (< 30 rida) koondatud: jah -> muu_vaike
+  Mudel                               |       G^2 | df_nom |      p_nom |  AIC(G^2) |  BIC(G^2)
+  ----------------------------------------------------------------------------------------
+  [V][T][K] (täielik sõltumatus)      |   1429.17 |    105 |    < 1e-15 |    1459.2 |    1551.4
+  [VT][K] (K sõltumatu V,T-st)        |   1026.73 |     78 |    < 1e-15 |    1110.7 |    1368.9
+  [VK][T] (T sõltumatu V,K-st)        |   1274.62 |     99 |    < 1e-15 |    1316.6 |    1445.7
+  [TK][V] (V sõltumatu T,K-st)        |    675.47 |     87 |    < 1e-15 |     741.5 |     944.3
+  [VT][TK] (V ja K sõltumatud | T)    |    273.03 |     60 |    < 1e-15 |     393.0 |     761.8
+  [VK][TK] (V ja T sõltumatud | K)    |    520.91 |     81 |    < 1e-15 |     598.9 |     838.6
+  [VT][VK] (T ja K sõltumatud | V)    |    872.18 |     72 |    < 1e-15 |     968.2 |    1263.2
+  [VT][VK][TK] (kõik paarismõjud)     |    208.85 |     54 |    < 1e-15 |     340.8 |     746.6
+  [VTK] (küllastunud mudel)           |      0.00 |      0 |          - |     240.0 |     977.6
+
+  Pesastatud osaliste seoste testid (Delta G^2 eelmise kahe mudeli vahel):
+    - Osaline VK (vanus x tase | tekstitüüp):  Delta G^2 =   64.18, df =  6, p = 6.35e-12
+    - Osaline TK (tüüp x tase  | vanus):       Delta G^2 =  663.33, df = 18, p = < 1e-15
+    - Osaline VT (vanus x tüüp | keeletase):   Delta G^2 =  312.06, df = 27, p = < 1e-15
+    - Kolmikmõju [VTK] ([VT][VK][TK] vs küllastunud): G^2 = 208.85, df_nom = 54 (df_eff = 30), p_eff = < 1e-15
+
+4. KIHISTATUD ANALÜÜS: VANUSE JA KEELETASEME SEOS TEKSTITÜÜPIDE SEES
+------------------------------------------------------------------------------------
+Kontrollime, kas vanuse ja keeletaseme vaheline seos püsib ühesugusena
+iga tekstitüübi sees eraldi (N >= 25; koondtasemed A, B, C).
+
+  Tekstitüüp     |     N | Spearman rho | Kendall tau_b |    Perm. p | Kruskal H |       KW p
+  --------------------------------------------------------------------------------------
+  essee          |  1610 |      -0.1356 |       -0.1266 |   0.000200 |     55.99 |   4.23e-12
+  vastkys        |   495 |      +0.0034 |       +0.0061 |   0.939012 |     43.18 |   2.26e-09
+  muu            |   461 |      -0.0582 |       -0.0550 |   0.210958 |      3.98 |   0.263401
+  isikiri        |   317 |      -0.2647 |       -0.2478 |   0.000200 |     26.90 |   6.17e-06
+  harjutus       |   221 |      +0.1360 |       +0.1320 |   0.042192 |      6.59 |   0.086202
+  arvamuslugu    |   179 |   konstantne |    konstantne |          - |         - |          -
+  amtkiri        |   161 |      -0.3378 |       -0.3046 |   0.000400 |     21.04 |   2.69e-05
+  tolge          |    66 |      -0.2474 |       -0.2397 |   0.102779 |      3.98 |   0.046097
+  analyys        |    56 |      +0.1855 |       +0.1777 |   0.162967 |      3.36 |   0.186415
+  ymberjutustus  |    36 |      -0.6860 |       -0.6629 |   0.000200 |     17.30 |   0.000175
+  referaat       |    28 |   konstantne |    konstantne |          - |         - |          -
+
+Tähelepanek: kihistamisel ilmneb tugev heterogeensus (kolmikkoosmõju [VTK]):
+  - Enamikus žanrites on noorematel kõrgem keeletase (negatiivne seos):
+    * `essee` (N = 1610): rho = -0.1356 (p = 0.000200), nt `kuni18` rühmas B+C = 79.0% vs `kuni40` 48.7%.
+    * `isikiri` (N = 317): rho = -0.2647 (p = 0.000200); `amtkiri` (N = 161): rho = -0.3378 (p = 0.000400); `ymberjutustus` (N = 36): rho = -0.6860 (p = 0.000200).
+  - Tüübis `harjutus` (N = 221) on nõrk positiivne suund (rho = +0.1360, p = 0.042192).
+  - Tüübis `vastkys` (N = 495) puudub monotoonne trend (rho = +0.0034, p = 0.939012), kuid Kruskal-Wallise test on tugevalt oluline (H = 43.18, p = 2.26e-09), mis näitab mittemonotoonset vanuseprofiili.
+  - `arvamuslugu` (N = 179) on 100% C-tasemel ning `referaat` (N = 28) esineb täisvalimis ainult ühes vanuserühmas (`kuni26`).
+
+5. MULTINOOMNE LOGISTILINE REGRESSIOON (SIHTTUNNUS: KEELETASE A / B / C)
+------------------------------------------------------------------------------------
+Et vältida täielikku eraldatust (`arvamuslugu` on 100% C-tasemel), sobitatakse
+multinoomne logistiline regressioon õppijate alamvalimile (ilma `cYDRkpymb`-ta,
+N = 3 453), kus harvad tüübid (< 50 rida: `referaat`, `ymberjutustus`, `batoo`)
+on koondatud gruppi `muu_vaike`. Baaskategooriad: keeletase='A',
+vanus='kuni26', tekstityyp='essee'.
+
+  Konvergents: True (max |grad| = 1.10e-12)
+  Log-tõepära: nullmudel = -3399.07 | ainult vanus = -3321.79 | ainult tüüp = -3046.62 | täismudel = -3009.97
+  Kogu mudeli LRT nullmudeli vastu: chi^2 = 778.19 (df = 22, p = < 1e-15)
+  Tunnuse `vanus` lisaväärtus (kontrollides tüüpi):      Delta chi^2 = 73.29 (df = 6, p = 8.63e-14)
+  Tunnuse `tekstityyp` lisaväärtus (kontrollides vanust): Delta chi^2 = 623.63 (df = 16, p = < 1e-15)
+  McFaddeni pseudo-R^2: ainult vanus = 0.0227 | ainult tüüp = 0.1037 | täismudel = 0.1145
+  Nagelkerke pseudo-R^2 (täismudel) = 0.2345
+  Klassifitseerimistäpsus: baasmudel = 46.5% | täismudel = 56.4%
+
+  Koefitsiendid log-šanssidele B vs A (baas):
+  Tunnus                 |     beta |      SE |       OR |         95% CI (OR) |  Wald z |          p
+  --------------------------------------------------------------------------------------------
+  (Intercept)            |   +0.196 |   0.057 |    1.217 |    [  1.09,   1.36] |   +3.43 |   0.000593
+  vanus=kuni18           |   +0.484 |   0.130 |    1.622 |    [  1.26,   2.09] |   +3.71 |   0.000204
+  vanus=kuni40           |   -0.662 |   0.120 |    0.516 |    [  0.41,   0.65] |   -5.50 |   3.72e-08
+  vanus=41plus           |   -0.271 |   0.228 |    0.762 |    [  0.49,   1.19] |   -1.19 |   0.234677
+  tüüp=vastkys           |   +1.195 |   0.148 |    3.303 |    [  2.47,   4.41] |   +8.08 |    < 1e-15
+  tüüp=muu               |   +0.309 |   0.118 |    1.362 |    [  1.08,   1.71] |   +2.62 |   0.008768
+  tüüp=isikiri           |   -1.458 |   0.155 |    0.233 |    [  0.17,   0.32] |   -9.42 |    < 1e-15
+  tüüp=harjutus          |   -1.437 |   0.174 |    0.238 |    [  0.17,   0.33] |   -8.27 |    < 1e-15
+  tüüp=amtkiri           |   +0.337 |   0.186 |    1.401 |    [  0.97,   2.02] |   +1.81 |   0.070201
+  tüüp=tolge             |   +1.206 |   0.329 |    3.339 |    [  1.75,   6.36] |   +3.67 |   0.000245
+  tüüp=analyys           |   +2.626 |   0.732 |   13.823 |    [  3.29,  58.03] |   +3.59 |   0.000333
+  tüüp=muu_vaike         |   -0.085 |   0.307 |    0.918 |    [  0.50,   1.68] |   -0.28 |   0.781097
+
+  Koefitsiendid log-šanssidele C vs A (baas):
+  Tunnus                 |     beta |      SE |       OR |         95% CI (OR) |  Wald z |          p
+  --------------------------------------------------------------------------------------------
+  (Intercept)            |   -1.598 |   0.101 |    0.202 |    [  0.17,   0.25] |  -15.86 |    < 1e-15
+  vanus=kuni18           |   +0.790 |   0.170 |    2.204 |    [  1.58,   3.07] |   +4.65 |   3.27e-06
+  vanus=kuni40           |   -0.871 |   0.217 |    0.418 |    [  0.27,   0.64] |   -4.02 |   5.80e-05
+  vanus=41plus           |   -0.549 |   0.492 |    0.578 |    [  0.22,   1.52] |   -1.11 |   0.265130
+  tüüp=vastkys           |   +2.330 |   0.177 |   10.277 |    [  7.27,  14.53] |  +13.18 |    < 1e-15
+  tüüp=muu               |   +0.837 |   0.174 |    2.310 |    [  1.64,   3.25] |   +4.81 |   1.48e-06
+  tüüp=isikiri           |   -2.389 |   0.515 |    0.092 |    [  0.03,   0.25] |   -4.63 |   3.58e-06
+  tüüp=harjutus          |   -2.405 |   0.591 |    0.090 |    [  0.03,   0.29] |   -4.07 |   4.66e-05
+  tüüp=amtkiri           |   +0.724 |   0.276 |    2.063 |    [  1.20,   3.54] |   +2.62 |   0.008760
+  tüüp=tolge             |   +1.103 |   0.486 |    3.014 |    [  1.16,   7.82] |   +2.27 |   0.023327
+  tüüp=analyys           |   +4.029 |   0.747 |   56.232 |    [ 13.01, 242.98] |   +5.40 |   6.80e-08
+  tüüp=muu_vaike         |   +1.863 |   0.315 |    6.443 |    [  3.47,  11.95] |   +5.91 |   3.45e-09
+
+6. KOKKUVÕTVAD JÄRELDUSED
+------------------------------------------------------------------------------------
+1) Kõik kolm tunnust on üksteisega statistiliselt väga tugevalt seotud (kõik paarikaupa
+   chi^2 testid p < 1e-15), kuid seoste tugevus ja suund sõltuvad alamkorpustest.
+2) Tugevaim ennustaja keeletasemele on `tekstityyp`:
+   - Koguvalimis V_corr = 0.4707 (U(K|T) = 19.3%), õppijate alamvalimis V_corr = 0.3292 (U(K|T) = 11.2%).
+   - Multinoomses regressioonis selgitab ainult tekstitüüp McFaddeni R^2 = 0.1037
+     (vs ainult vanus 0.0227; koos 0.1145, Nagelkerke R^2 = 0.2345).
+   - Algajatele (A-tase) on tüüpilised `isikiri` (79.2% A), `harjutus` (77.4% A) ja `ymberjutustus` (63.9% A).
+   - Kesktasemele (B-tase) on iseloomulikud `tolge` (71.2% B), `analyys` (57.1% B),
+     `vastkys` (55.8% B), `amtkiri` (52.8% B) ja `essee` (49.3% B).
+   - Kõrgtasemele (C-tase) on tüüpilised `arvamuslugu` (100% C, pea kõik C2),
+     `referaat` (67.9% C) ja `analyys` (39.3% C).
+3) Simpsoni paradoks `vanus` x `keeletase` seoses:
+   - Koguvalimis (N = 3714) on üldine monotoonne korrelatsioon nullilähedane
+     (Spearmani rho = +0.0076, p = 0.646271), kuid `41plus` rühmas on 57.1% C-tasemel.
+     Selle põhjustab alamkorpus `cYDRkpymb` (valdavalt eesti emakeelega autorite C2 arvamuslood).
+   - Õppijate põhihulgas (ilma `cYDRkpymb`-ta, N = 3533) on seos selgelt NEGATIIVNE
+     (rho = -0.1592, p = 0.000200):
+     sama kehtib ka eesti emakeelega autorite täielikul välistamisel paarikaupa valimis
+     (N = 3492: chi^2 = 95.94, rho = -0.1430, p = 0.000200).
+     Õppijate seas on alla 18- ja 19–26-aastastel sagedamini B/C-tase,
+     samas kui `kuni40` (60.5% A) ja `41plus` (62.0% A) rühmas on ülekaalus A-tase.
+4) Kolmemõõtmeline log-lineaarne mudeldamine ja regressioon kinnitavad, et nii
+   `vanus` (Delta G^2 = 63.77 koguvalimis, 64.18 õppijatel; mõlemad p < 1e-11)
+   kui `tekstityyp` (Delta G^2 = 1153.85 koguvalimis, 663.33 õppijatel; p < 1e-15)
+   omavad sõltumatut seost keeletasemega ka üksteist kontrollides, ning lisaks
+   esineb statistiliselt oluline kolmikkoosmõju [VTK] (G^2 = 206.08 / 208.85, p < 1e-15) — vanuse seos keeletasemega on žanriti erinev.

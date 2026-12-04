@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eesti keele korpuse metaandmete interaktiivne analüüs (dokmeta.txt)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>Eesti keele õppijate korpuse metaandmete uurija</h1>
+        <p class="subtitle">
+          Interaktiivne analüüs andmestiku <code>dokmeta.txt</code> põhjal (N = 12 724 dokumenti) · Vanus, tekstitüüp ja keeletase
+        </p>
+      </div>
+      <div class="preset-bar" aria-label="Kiirvalikud">
+        <button class="preset-btn active" data-preset="valid_vtk">Kehtivad V+T+K</button>
+        <button class="preset-btn" data-preset="learners">Õppijad (ilma cYDRkpymb)</button>
+        <button class="preset-btn" data-preset="all_with_na">Kõik read (sh NA)</button>
+        <button class="preset-btn" data-preset="essays">Ainult esseed</button>
+        <button class="preset-btn" data-preset="older_learners">27+ õppijad</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Filtrid">
+      <div class="filter-section global-switches">
+        <h2>Analüüsirežiim</h2>
+        <label class="switch-row">
+          <input type="checkbox" id="chkExcludeCydr" />
+          <span>Välista korpus <code>cYDRkpymb</code> <small>(emakeelsed C2-arvamuslood)</small></span>
+        </label>
+        <label class="switch-row">
+          <input type="checkbox" id="chkNonEstL1" />
+          <span>Ainult mitte-eesti emakeel</span>
+        </label>
+        <label class="switch-row">
+          <input type="checkbox" id="chkIncludeNA" />
+          <span>Kaasa <code>NA / tühi</code> väärtused</span>
+        </label>
+      </div>
+
+      <div class="filter-section">
+        <div class="filter-head">
+          <h2>Vanus (<code>vanus</code>)</h2>
+          <div class="mini-actions">
+            <button type="button" class="link-btn" data-action="all" data-group="vanus">Kõik</button>
+            <button type="button" class="link-btn" data-action="none" data-group="vanus">Tühjenda</button>
+          </div>
+        </div>
+        <div id="filter-vanus" class="pill-grid"></div>
+      </div>
+
+      <div class="filter-section">
+        <div class="filter-head">
+          <h2>Keeletase (<code>keeletase</code>)</h2>
+          <div class="mini-actions">
+            <button type="button" class="link-btn" data-action="all" data-group="keeletase">Kõik</button>
+            <button type="button" class="link-btn" data-action="none" data-group="keeletase">Tühjenda</button>
+          </div>
+        </div>
+        <div class="broad-level-bar">
+          <button type="button" class="broad-btn" data-broad="A">A-tasemed</button>
+          <button type="button" class="broad-btn" data-broad="B">B-tasemed</button>
+          <button type="button" class="broad-btn" data-broad="C">C-tasemed</button>
+        </div>
+        <div id="filter-keeletase" class="pill-grid"></div>
+      </div>
+
+      <div class="filter-section">
+        <div class="filter-head">
+          <h2>Tekstitüüp (<code>tekstityyp</code>)</h2>
+          <div class="mini-actions">
+            <button type="button" class="link-btn" data-action="all" data-group="tekstityyp">Kõik</button>
+            <button type="button" class="link-btn" data-action="none" data-group="tekstityyp">Tühjenda</button>
+          </div>
+        </div>
+        <div id="filter-tekstityyp" class="pill-grid"></div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div id="contextBanner" class="context-banner hidden"></div>
+
+      <section class="kpi-grid" id="kpiGrid">
+        <div class="kpi-card">
+          <div class="kpi-label">Valitud dokumente</div>
+          <div class="kpi-value" id="kpiCount">–</div>
+          <div class="kpi-sub" id="kpiShare">–</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Domineeriv keeletase</div>
+          <div class="kpi-value" id="kpiTopLevel">–</div>
+          <div class="kpi-sub" id="kpiLevelMix">–</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Sagedasem vanus ja žanr</div>
+          <div class="kpi-value" id="kpiTopAgeGenre">–</div>
+          <div class="kpi-sub" id="kpiVtkComplete">–</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Korpuse ja emakeele taust</div>
+          <div class="kpi-value" id="kpiEstL1">–</div>
+          <div class="kpi-sub" id="kpiTopKorpus">–</div>
+        </div>
+      </section>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="charts" role="tab">Interaktiivsed joonised</button>
+        <button class="tab-btn" data-tab="stats" role="tab">Statistilised testid ja risttabelid</button>
+        <button class="tab-btn" data-tab="table" role="tab">Koondandmed ja eksport</button>
+        <button class="tab-btn" data-tab="deep" role="tab">Süvaanalüüsi joonised (8 tk)</button>
+      </nav>
+
+      <div id="emptyState" class="empty-state hidden">
+        <h3>Valitud filtritele ei vasta ühtegi dokumenti</h3>
+        <p>Muuda vanuse, tekstitüübi või keeletaseme valikuid või lähtesta filtrid.</p>
+        <button type="button" id="btnResetEmpty" class="primary-btn">Lähtesta filtrid</button>
+      </div>
+
+      <!-- TAB 1: INTERAKTIIVSED JOONISED -->
+      <section id="tab-charts" class="tab-panel active">
+        <div class="charts-grid">
+          <article class="chart-card">
+            <div class="card-head">
+              <div>
+                <h3>Keeletase vanusegruppide lõikes</h3>
+                <p class="card-sub" id="subChartAgeLevel">–</p>
+              </div>
+              <div class="card-controls">
+                <select id="selAgeLevelMode" aria-label="Skaala režiim">
+                  <option value="pct">Osakaal (%)</option>
+                  <option value="count">Arv (n)</option>
+                </select>
+                <select id="selAgeLevelGran" aria-label="Taseme detailsus">
+                  <option value="broad">Koond (A / B / C)</option>
+                  <option value="raw">Täpne (A..C2)</option>
+                </select>
+              </div>
+            </div>
+            <div id="chartAgeLevel" class="svg-host"></div>
+          </article>
+
+          <article class="chart-card">
+            <div class="card-head">
+              <div>
+                <h3>Vanusetrend: tasemete osakaalud vanuse kasvades</h3>
+                <p class="card-sub" id="subChartTrend">–</p>
+              </div>
+              <div class="card-controls">
+                <label class="inline-chk">
+                  <input type="checkbox" id="chkCompareLearners" checked />
+                  <span>Võrdle ilma <code>cYDRkpymb</code>-ta</span>
+                </label>
+              </div>
+            </div>
+            <div id="chartTrend" class="svg-host"></div>
+          </article>
+
+          <article class="chart-card wide">
+            <div class="card-head">
+              <div>
+                <h3>Tekstitüüpide profiil keeletaseme järgi</h3>
+                <p class="card-sub" id="subChartGenreLevel">–</p>
+              </div>
+              <div class="card-controls">
+                <select id="selGenreMode" aria-label="Žanri graafiku režiim">
+                  <option value="pct">100% osakaal + maht</option>
+                  <option value="count">Dokumentide arv (n)</option>
+                </select>
+              </div>
+            </div>
+            <div id="chartGenreLevel" class="svg-host"></div>
+          </article>
+
+          <article class="chart-card wide">
+            <div class="card-head">
+              <div>
+                <h3>Vanuse × tekstitüübi maatriks</h3>
+                <p class="card-sub" id="subChartAgeGenre">–</p>
+              </div>
+              <div class="card-controls">
+                <select id="selHeatmapMetric" aria-label="Maatriksi mõõdik">
+                  <option value="z">Habermani jääk (z)</option>
+                  <option value="pct">Reaprotsent (%)</option>
+                  <option value="count">Sagedus (n)</option>
+                </select>
+              </div>
+            </div>
+            <div id="chartAgeGenre" class="svg-host"></div>
+          </article>
+
+          <article class="chart-card wide">
+            <div class="card-head">
+              <div>
+                <h3>Valitud dokumentide taustaprofiil</h3>
+                <p class="card-sub">Emakeel, elukoht, sugu, alamkorpus, haridus ja abivahendid valitud alamhulgal</p>
+              </div>
+            </div>
+            <div id="chartBackground" class="bg-mini-grid"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TAB 2: STATISTILISED TESTID JA RISTTABELID -->
+      <section id="tab-stats" class="tab-panel">
+        <div class="stats-controls">
+          <span>Risttabelite kuvamisviis:</span>
+          <select id="selMatrixDisplay">
+            <option value="count_pct">Sagedus ja reaprotsent</option>
+            <option value="z_res">Habermani standardiseeritud jääk (z)</option>
+            <option value="expected">Vaatlus vs oodatav sagedus</option>
+          </select>
+        </div>
+        <div id="statsContainer" class="stats-stack"></div>
+      </section>
+
+      <!-- TAB 3: KOONDANDMED -->
+      <section id="tab-table" class="tab-panel">
+        <div class="table-toolbar">
+          <div class="table-summary" id="tableSummary">–</div>
+          <div class="table-actions">
+            <input type="search" id="txtTableSearch" placeholder="Otsi (nt vene, tallinn, essee)..." />
+            <button type="button" id="btnExportCsv" class="primary-btn">Laadi alla CSV</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="dataTable">
+            <thead>
+              <tr>
+                <th data-sort="vanus">Vanus</th>
+                <th data-sort="tekstityyp">Tekstitüüp</th>
+                <th data-sort="keeletase">Keeletase</th>
+                <th data-sort="korpus">Korpus</th>
+                <th data-sort="emakeel">Emakeel</th>
+                <th data-sort="elukoht">Elukoht</th>
+                <th data-sort="sugu">Sugu</th>
+                <th data-sort="haridus">Haridus</th>
+                <th data-sort="abivahendid">Abivahendid</th>
+                <th data-sort="n" class="num">Dokumente</th>
+              </tr>
+            </thead>
+            <tbody id="dataTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 4: EELNEVALT KOOSTATUD SÜVAANALÜÜSI JOONISED -->
+      <section id="tab-deep" class="tab-panel">
+        <div class="deep-intro">
+          <h3>Kogu andmestiku süvaanalüüsi joonised</h3>
+          <p>
+            Need 8 staatilist vektorgraafikut võtavad kokku kogu andmestiku põhjal tehtud süvaanalüüsi
+            (sh 3D hierarhilised log-lineaarsed mudelid, Simpsoni paradoksi ja multinoomse logistilise regressiooni).
+          </p>
+        </div>
+        <div id="deepGallery" class="deep-gallery"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="tooltip" class="tooltip hidden"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

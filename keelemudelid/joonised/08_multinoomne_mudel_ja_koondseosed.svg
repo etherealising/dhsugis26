@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="680" viewBox="0 0 1220 680">
+<rect width="1220" height="680" fill="#ffffff"/>
+<text x="32.0" y="36.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" >8. Multinoomne logistiline regressioon (õppijad, N = 3 453): sõltumatud šansside suhted (OR)</text>
+<text x="32.0" y="60.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="start" >Baasklassid: keeletase=&#x27;A&#x27;, vanus=&#x27;kuni26&#x27;, tekstityyp=&#x27;essee&#x27; | Kogu mudeli LRT chi^2 = 778.2 (p &lt; 1e-15), McFaddeni R^2 = 0.1145</text>
+<line x1="32" y1="72.0" x2="1188" y2="72.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="32" y="94" width="790" height="534" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="50.0" y="120.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >A. Šansside suhted (OR ja 95% CI, log-skaala) võrreldes A-tasemega</text>
+<circle cx="56" cy="142" r="5" fill="#2563eb"/>
+<text x="68.0" y="146.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="start" >B vs A (baas)</text>
+<circle cx="190" cy="142" r="5" fill="#059669"/>
+<text x="202.0" y="146.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#059669" text-anchor="start" >C vs A (baas)</text>
+<text x="340.0" y="146.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start" >OR &gt; 1: suurem tõenäosus olla kõrgemal tasemel</text>
+<line x1="251.7" y1="166" x2="251.7" y2="581" stroke="#e2e8f0" stroke-width="1" />
+<text x="251.7" y="599.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >0.05</text>
+<line x1="294.6" y1="166" x2="294.6" y2="581" stroke="#e2e8f0" stroke-width="1" />
+<text x="294.6" y="599.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >0.1</text>
+<line x1="351.3" y1="166" x2="351.3" y2="581" stroke="#e2e8f0" stroke-width="1" />
+<text x="351.3" y="599.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >0.25</text>
+<line x1="437.1" y1="166" x2="437.1" y2="581" stroke="#475569" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="437.1" y="599.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" >1</text>
+<line x1="522.8" y1="166" x2="522.8" y2="581" stroke="#e2e8f0" stroke-width="1" />
+<text x="522.8" y="599.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >4</text>
+<line x1="579.5" y1="166" x2="579.5" y2="581" stroke="#e2e8f0" stroke-width="1" />
+<text x="579.5" y="599.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >10</text>
+<line x1="679.1" y1="166" x2="679.1" y2="581" stroke="#e2e8f0" stroke-width="1" />
+<text x="679.1" y="599.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >50</text>
+<line x1="764.9" y1="166" x2="764.9" y2="581" stroke="#e2e8f0" stroke-width="1" />
+<text x="764.9" y="599.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >200</text>
+<text x="492.5" y="617.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" >Šansside suhe OR (log-skaala; 1 = puudub erinevus baaskategooriast)</text>
+<text x="183.0" y="188.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >vanus=kuni18</text>
+<line x1="451.2" y1="178.9" x2="482.8" y2="178.9" stroke="#2563eb" stroke-width="2"/>
+<circle cx="467.0" cy="178.9" r="4.2" fill="#2563eb"/>
+<line x1="465.4" y1="190.9" x2="506.5" y2="190.9" stroke="#059669" stroke-width="2"/>
+<circle cx="486.0" cy="190.9" r="4.2" fill="#059669"/>
+<text x="183.0" y="226.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >vanus=kuni40</text>
+<line x1="381.5" y1="216.6" x2="410.7" y2="216.6" stroke="#2563eb" stroke-width="2"/>
+<circle cx="396.1" cy="216.6" r="4.2" fill="#2563eb"/>
+<line x1="356.9" y1="228.6" x2="409.4" y2="228.6" stroke="#059669" stroke-width="2"/>
+<circle cx="383.1" cy="228.6" r="4.2" fill="#059669"/>
+<text x="183.0" y="264.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >vanus=41plus</text>
+<line x1="392.6" y1="254.3" x2="448.0" y2="254.3" stroke="#2563eb" stroke-width="2"/>
+<circle cx="420.3" cy="254.3" r="4.2" fill="#2563eb"/>
+<line x1="343.4" y1="266.3" x2="462.8" y2="266.3" stroke="#059669" stroke-width="2"/>
+<circle cx="403.1" cy="266.3" r="4.2" fill="#059669"/>
+<line x1="48" y1="279.2" x2="790" y2="279.2" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="183.0" y="302.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >tüüp=vastkys</text>
+<line x1="493.1" y1="292.0" x2="528.9" y2="292.0" stroke="#2563eb" stroke-width="2"/>
+<circle cx="511.0" cy="292.0" r="4.2" fill="#2563eb"/>
+<line x1="559.8" y1="304.0" x2="602.7" y2="304.0" stroke="#059669" stroke-width="2"/>
+<circle cx="581.2" cy="304.0" r="4.2" fill="#059669"/>
+<text x="183.0" y="339.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >tüüp=muu</text>
+<line x1="441.9" y1="329.8" x2="470.4" y2="329.8" stroke="#2563eb" stroke-width="2"/>
+<circle cx="456.2" cy="329.8" r="4.2" fill="#2563eb"/>
+<line x1="467.8" y1="341.8" x2="510.0" y2="341.8" stroke="#059669" stroke-width="2"/>
+<circle cx="488.9" cy="341.8" r="4.2" fill="#059669"/>
+<text x="183.0" y="377.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >tüüp=isikiri</text>
+<line x1="328.1" y1="367.5" x2="365.6" y2="367.5" stroke="#2563eb" stroke-width="2"/>
+<circle cx="346.9" cy="367.5" r="4.2" fill="#2563eb"/>
+<line x1="226.8" y1="379.5" x2="351.8" y2="379.5" stroke="#059669" stroke-width="2"/>
+<circle cx="289.3" cy="379.5" r="4.2" fill="#059669"/>
+<text x="183.0" y="415.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >tüüp=harjutus</text>
+<line x1="327.0" y1="405.2" x2="369.2" y2="405.2" stroke="#2563eb" stroke-width="2"/>
+<circle cx="348.1" cy="405.2" r="4.2" fill="#2563eb"/>
+<line x1="216.6" y1="417.2" x2="359.9" y2="417.2" stroke="#059669" stroke-width="2"/>
+<circle cx="288.2" cy="417.2" r="4.2" fill="#059669"/>
+<text x="183.0" y="453.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >tüüp=amtkiri</text>
+<line x1="435.3" y1="443.0" x2="480.5" y2="443.0" stroke="#2563eb" stroke-width="2"/>
+<circle cx="457.9" cy="443.0" r="4.2" fill="#2563eb"/>
+<line x1="448.4" y1="455.0" x2="515.4" y2="455.0" stroke="#059669" stroke-width="2"/>
+<circle cx="481.9" cy="455.0" r="4.2" fill="#059669"/>
+<text x="183.0" y="490.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >tüüp=tolge</text>
+<line x1="471.8" y1="480.7" x2="551.5" y2="480.7" stroke="#2563eb" stroke-width="2"/>
+<circle cx="511.7" cy="480.7" r="4.2" fill="#2563eb"/>
+<line x1="446.3" y1="492.7" x2="564.3" y2="492.7" stroke="#059669" stroke-width="2"/>
+<circle cx="505.3" cy="492.7" r="4.2" fill="#059669"/>
+<text x="183.0" y="528.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >tüüp=analyys</text>
+<line x1="510.8" y1="518.4" x2="688.3" y2="518.4" stroke="#2563eb" stroke-width="2"/>
+<circle cx="599.6" cy="518.4" r="4.2" fill="#2563eb"/>
+<line x1="595.8" y1="530.4" x2="777.0" y2="530.4" stroke="#059669" stroke-width="2"/>
+<circle cx="686.4" cy="530.4" r="4.2" fill="#059669"/>
+<text x="183.0" y="566.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" >tüüp=muu_vaike</text>
+<line x1="394.5" y1="556.1" x2="469.1" y2="556.1" stroke="#2563eb" stroke-width="2"/>
+<circle cx="431.8" cy="556.1" r="4.2" fill="#2563eb"/>
+<line x1="514.1" y1="568.1" x2="590.6" y2="568.1" stroke="#059669" stroke-width="2"/>
+<circle cx="552.3" cy="568.1" r="4.2" fill="#059669"/>
+<rect x="842" y="94" width="346" height="534" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="860.0" y="122.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >B. Kumb tunnus selgitab rohkem?</text>
+<text x="860.0" y="142.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start" >Mudelite võrdlus (McFaddeni pseudo-R^2)</text>
+<text x="866.0" y="186.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start" >Ainult `vanus`</text>
+<text x="1164.0" y="186.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="end" >R^2 = 0.0227</text>
+<rect x="866" y="196" width="298" height="24" rx="4" fill="#e2e8f0"/>
+<rect x="866" y="196" width="48.4" height="24" rx="4" fill="#f59e0b"/>
+<text x="866.0" y="236.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >Delta chi^2 = 73.3 (lisaks tüübile)</text>
+<text x="866.0" y="282.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start" >Ainult `tekstityyp`</text>
+<text x="1164.0" y="282.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb" text-anchor="end" >R^2 = 0.1037</text>
+<rect x="866" y="292" width="298" height="24" rx="4" fill="#e2e8f0"/>
+<rect x="866" y="292" width="220.7" height="24" rx="4" fill="#2563eb"/>
+<text x="866.0" y="332.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >Delta chi^2 = 623.6 (lisaks vanusele)</text>
+<text x="866.0" y="378.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start" >Mõlemad koos</text>
+<text x="1164.0" y="378.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#059669" text-anchor="end" >R^2 = 0.1145</text>
+<rect x="866" y="388" width="298" height="24" rx="4" fill="#e2e8f0"/>
+<rect x="866" y="388" width="243.7" height="24" rx="4" fill="#059669"/>
+<text x="866.0" y="428.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >Nagelkerke R^2 = 0.235</text>
+<rect x="860" y="468" width="310" height="140" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="872.0" y="492.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start" >Põhijäreldused mudelist:</text>
+<text x="872.0" y="512.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >1. Tekstitüüp selgitab ~4.6x rohkem kui vanus.</text>
+<text x="872.0" y="526.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >2. `kuni18` omab suuremaid šansse olla B/C</text>
+<text x="872.0" y="541.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >   tasemel kui `kuni26` (OR = 1.62 ja 2.20).</text>
+<text x="872.0" y="555.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >3. `kuni40` on selgelt madalamal tasemel</text>
+<text x="872.0" y="570.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >   (OR = 0.52 ja 0.42, p &lt; 0.0001).</text>
+<text x="872.0" y="584.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >4. `analyys` ja `vastkys` seostuvad tugevalt</text>
+<text x="872.0" y="599.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >   kõrgtasemega; `isikiri`/`harjutus` A-ga.</text>
+<line x1="32" y1="646" x2="1188" y2="646" stroke="#e2e8f0" stroke-width="1"/>
+<text x="32.0" y="666.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >Õppijate alamvalim (ilma `cYDRkpymb`-ta). Harvad žanrid (`referaat`, `ymberjutustus`, `batoo`) koondatud gruppi `muu_vaike`. Klassifitseerimistäpsus tõuseb 46.5% -&gt; 56.4%.</text>
+</svg>

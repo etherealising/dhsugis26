@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="580" viewBox="0 0 1180 580">
+<rect width="1180" height="580" fill="#ffffff"/>
+<text x="32.0" y="36.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" >5. Vähem ilmselge eripära: täpsete CEFR-alatasemete (A1–C2) koondumine</text>
+<text x="32.0" y="60.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="start" >Alatasemega märgendatud tekstid vanusega (N = 824): Spearmani rho = +0.450 (p &lt; 0.001) — tugevamalt kallutatud kui üldtasemed!</text>
+<line x1="32" y1="72.0" x2="1148" y2="72.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="64" y="92" width="14" height="14" rx="3" fill="#fbbf24"/>
+<text x="84.0" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start" >A1</text>
+<rect x="164" y="92" width="14" height="14" rx="3" fill="#d97706"/>
+<text x="184.0" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start" >A2</text>
+<rect x="264" y="92" width="14" height="14" rx="3" fill="#60a5fa"/>
+<text x="284.0" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start" >B1</text>
+<rect x="364" y="92" width="14" height="14" rx="3" fill="#1d4ed8"/>
+<text x="384.0" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start" >B2</text>
+<rect x="464" y="92" width="14" height="14" rx="3" fill="#34d399"/>
+<text x="484.0" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start" >C1</text>
+<rect x="564" y="92" width="14" height="14" rx="3" fill="#047857"/>
+<text x="584.0" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start" >C2</text>
+<rect x="32" y="122" width="545" height="398" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="50.0" y="148.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >A. Alatasemed vanusegruppides (N = 824)</text>
+<text x="50.0" y="166.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start" >A1 esineb vaid 1 korral; 41+ grupis on 132/153 (86.3%) tasemel C2</text>
+<text x="145.0" y="224.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end" >≤18</text>
+<text x="145.0" y="239.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="end" >n=102</text>
+<rect x="155.0" y="200.0" width="19.4" height="52.5" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
+<rect x="174.4" y="200.0" width="127.8" height="52.5" fill="#60a5fa" stroke="#ffffff" stroke-width="1"/>
+<text x="238.3" y="230.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >B1 32%</text>
+<rect x="302.2" y="200.0" width="100.7" height="52.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+<text x="352.5" y="230.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >B2 25%</text>
+<rect x="402.8" y="200.0" width="147.2" height="52.5" fill="#34d399" stroke="#ffffff" stroke-width="1"/>
+<text x="476.4" y="230.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >C1 37%</text>
+<text x="145.0" y="296.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end" >19–26</text>
+<text x="145.0" y="311.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="end" >n=463</text>
+<rect x="155.0" y="272.5" width="0.9" height="52.5" fill="#fbbf24" stroke="#ffffff" stroke-width="1"/>
+<rect x="155.9" y="272.5" width="62.3" height="52.5" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
+<text x="187.0" y="302.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >A2 16%</text>
+<rect x="218.1" y="272.5" width="192.8" height="52.5" fill="#60a5fa" stroke="#ffffff" stroke-width="1"/>
+<text x="314.5" y="302.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >B1 49%</text>
+<rect x="410.9" y="272.5" width="105.8" height="52.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+<text x="463.8" y="302.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >B2 27%</text>
+<rect x="516.7" y="272.5" width="29.9" height="52.5" fill="#34d399" stroke="#ffffff" stroke-width="1"/>
+<rect x="546.6" y="272.5" width="3.4" height="52.5" fill="#047857" stroke="#ffffff" stroke-width="1"/>
+<text x="145.0" y="369.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end" >27–40</text>
+<text x="145.0" y="384.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="end" >n=106</text>
+<rect x="155.0" y="345.0" width="52.2" height="52.5" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
+<text x="181.1" y="375.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >A2 13%</text>
+<rect x="207.2" y="345.0" width="104.3" height="52.5" fill="#60a5fa" stroke="#ffffff" stroke-width="1"/>
+<text x="259.3" y="375.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >B1 26%</text>
+<rect x="311.5" y="345.0" width="41.0" height="52.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+<rect x="352.5" y="345.0" width="26.1" height="52.5" fill="#34d399" stroke="#ffffff" stroke-width="1"/>
+<rect x="378.6" y="345.0" width="171.4" height="52.5" fill="#047857" stroke="#ffffff" stroke-width="1"/>
+<text x="464.3" y="375.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >C2 43%</text>
+<text x="145.0" y="441.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end" >41+</text>
+<text x="145.0" y="456.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="end" >n=153</text>
+<rect x="155.0" y="417.5" width="2.6" height="52.5" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
+<rect x="157.6" y="417.5" width="36.1" height="52.5" fill="#60a5fa" stroke="#ffffff" stroke-width="1"/>
+<rect x="193.7" y="417.5" width="10.3" height="52.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+<rect x="204.1" y="417.5" width="5.2" height="52.5" fill="#34d399" stroke="#ffffff" stroke-width="1"/>
+<rect x="209.2" y="417.5" width="340.8" height="52.5" fill="#047857" stroke="#ffffff" stroke-width="1"/>
+<text x="379.6" y="447.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle" >C2 86%</text>
+<rect x="598" y="122" width="550" height="398" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="616.0" y="148.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >B. Alatasemed peamistes tekstitüüpides (n ≥ 15)</text>
+<text x="616.0" y="166.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start" >Ülejäänud 71.1% andmestikust on märgendatud vaid üldtasemena (A, B, C)</text>
+<text x="710.0" y="231.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" >essee (517)</text>
+<rect x="720.0" y="195.0" width="63.5" height="65.0" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
+<text x="751.7" y="231.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >A2 16%</text>
+<rect x="783.5" y="195.0" width="195.8" height="65.0" fill="#60a5fa" stroke="#ffffff" stroke-width="1"/>
+<text x="881.4" y="231.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >B1 48%</text>
+<rect x="979.3" y="195.0" width="97.1" height="65.0" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+<text x="1027.9" y="231.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >B2 24%</text>
+<rect x="1076.4" y="195.0" width="46.2" height="65.0" fill="#34d399" stroke="#ffffff" stroke-width="1"/>
+<rect x="1122.6" y="195.0" width="2.4" height="65.0" fill="#047857" stroke="#ffffff" stroke-width="1"/>
+<text x="710.0" y="306.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" >arvamuslugu (182)</text>
+<rect x="720.0" y="270.0" width="405.0" height="65.0" fill="#047857" stroke="#ffffff" stroke-width="1"/>
+<text x="922.5" y="306.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >C2 100%</text>
+<text x="710.0" y="381.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" >muu (82)</text>
+<rect x="720.0" y="345.0" width="34.6" height="65.0" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
+<rect x="754.6" y="345.0" width="172.9" height="65.0" fill="#60a5fa" stroke="#ffffff" stroke-width="1"/>
+<text x="841.0" y="381.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >B1 43%</text>
+<rect x="927.4" y="345.0" width="158.0" height="65.0" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+<text x="1006.5" y="381.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >B2 39%</text>
+<rect x="1085.5" y="345.0" width="39.5" height="65.0" fill="#34d399" stroke="#ffffff" stroke-width="1"/>
+<text x="710.0" y="456.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" >harjutus (15)</text>
+<rect x="720.0" y="420.0" width="27.0" height="65.0" fill="#fbbf24" stroke="#ffffff" stroke-width="1"/>
+<rect x="747.0" y="420.0" width="81.0" height="65.0" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
+<text x="787.5" y="456.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >A2 20%</text>
+<rect x="828.0" y="420.0" width="216.0" height="65.0" fill="#60a5fa" stroke="#ffffff" stroke-width="1"/>
+<text x="936.0" y="456.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >B1 53%</text>
+<rect x="1044.0" y="420.0" width="81.0" height="65.0" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+<text x="1084.5" y="456.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >B2 20%</text>
+<line x1="32" y1="546" x2="1148" y2="546" stroke="#e2e8f0" stroke-width="1"/>
+<text x="32.0" y="566.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >Näitab, et täpsed alatasemed ei ole žanriti ühtlaselt jaotunud: nt `essee` kasutab peamiselt B1/B2/A2, `harjutus` B1/A2/B2 ja `arvamuslugu` ainult C2.</text>
+</svg>

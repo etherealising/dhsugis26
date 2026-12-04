@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620">
+<rect width="1280" height="620" fill="#ffffff"/>
+<text x="32.0" y="36.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" >1. Põhitunnuste jaotus ja andmete katvus (dokmeta.txt)</text>
+<text x="32.0" y="60.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="start" >Kogumaht N = 12 724 dokumenti | Kehtivad väärtused: vanus 3928 (30.9%), tekstitüüp 4361 (34.3%), keeletase 4064 (31.9%)</text>
+<line x1="32" y1="72.0" x2="1248" y2="72.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="32" y="92" width="360" height="470" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="48.0" y="118.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >A. Vanuserühmad (kehtiv N = 3928)</text>
+<text x="48.0" y="136.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start" >Puudub (NA/tühi): 8796 (69.1%)</text>
+<rect x="416" y="92" width="430" height="470" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="432.0" y="118.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >B. Tekstitüüp (kehtiv N = 4361)</text>
+<text x="432.0" y="136.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start" >Puudub (NA/tühi): 8363 (65.7%)</text>
+<rect x="870" y="92" width="378" height="470" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="886.0" y="118.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >C. Keeletase toorkoodina (kehtiv N = 4064)</text>
+<text x="886.0" y="136.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start" >Puudub (NA/tühi): 8660 (68.1%)</text>
+<rect x="91.2" y="428.6" width="50" height="81.4" rx="4" fill="#0ea5e9"/>
+<text x="116.2" y="412.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" >649</text>
+<text x="116.2" y="425.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >(16.5%)</text>
+<text x="116.2" y="528.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle" >≤18</text>
+<text x="116.2" y="543.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="normal" fill="#475569" text-anchor="middle" >kuni18</text>
+<rect x="163.8" y="190.0" width="50" height="320.0" rx="4" fill="#6366f1"/>
+<text x="188.8" y="174.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" >2551</text>
+<text x="188.8" y="187.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >(64.9%)</text>
+<text x="188.8" y="528.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle" >19–26</text>
+<text x="188.8" y="543.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="normal" fill="#475569" text-anchor="middle" >kuni26</text>
+<rect x="236.2" y="448.9" width="50" height="61.1" rx="4" fill="#f59e0b"/>
+<text x="261.2" y="432.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" >487</text>
+<text x="261.2" y="445.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >(12.4%)</text>
+<text x="261.2" y="528.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle" >27–40</text>
+<text x="261.2" y="543.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="normal" fill="#475569" text-anchor="middle" >kuni40</text>
+<rect x="308.8" y="479.8" width="50" height="30.2" rx="4" fill="#ef4444"/>
+<text x="333.8" y="463.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" >241</text>
+<text x="333.8" y="476.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" >(6.1%)</text>
+<text x="333.8" y="528.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle" >41+</text>
+<text x="333.8" y="543.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="normal" fill="#475569" text-anchor="middle" >41plus</text>
+<line x1="80" y1="510" x2="370" y2="510" stroke="#94a3b8"/>
+<text x="523.0" y="175.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="end" >essee</text>
+<rect x="531" y="159.0" width="235.0" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="772.0" y="175.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >2139 (49.0%)</text>
+<text x="523.0" y="205.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="end" >vastkys</text>
+<rect x="531" y="189.0" width="54.4" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="591.4" y="205.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >495 (11.4%)</text>
+<text x="523.0" y="235.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="end" >muu</text>
+<rect x="531" y="219.0" width="52.2" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="589.2" y="235.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >475 (10.9%)</text>
+<text x="523.0" y="265.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="end" >isikiri</text>
+<rect x="531" y="249.0" width="35.2" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="572.2" y="265.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >320 (7.3%)</text>
+<text x="523.0" y="295.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="end" >amtkiri</text>
+<rect x="531" y="279.0" width="33.4" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="570.4" y="295.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >304 (7.0%)</text>
+<text x="523.0" y="325.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="end" >harjutus</text>
+<rect x="531" y="309.0" width="27.1" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="564.1" y="325.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >247 (5.7%)</text>
+<text x="523.0" y="355.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="end" >arvamuslugu</text>
+<rect x="531" y="339.0" width="20.1" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="557.1" y="355.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >183 (4.2%)</text>
+<text x="523.0" y="385.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="end" >tolge</text>
+<rect x="531" y="369.0" width="8.0" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="545.0" y="385.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >73 (1.7%)</text>
+<text x="523.0" y="415.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="end" >analyys</text>
+<rect x="531" y="399.0" width="6.2" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="543.2" y="415.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >56 (1.3%)</text>
+<text x="523.0" y="445.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="end" >ymberjutustus</text>
+<rect x="531" y="429.0" width="4.0" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="541.0" y="445.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >36 (0.8%)</text>
+<text x="523.0" y="475.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="end" >referaat</text>
+<rect x="531" y="459.0" width="3.1" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="540.1" y="475.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >28 (0.6%)</text>
+<text x="523.0" y="505.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="end" >batoo</text>
+<rect x="531" y="489.0" width="2.0" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="539.0" y="505.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >4 (0.1%)</text>
+<text x="523.0" y="535.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="end" >trilumunud</text>
+<rect x="531" y="519.0" width="2.0" height="23.0" rx="3" fill="#3b82f6"/>
+<text x="539.0" y="535.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >1 (0.0%)</text>
+<text x="922.0" y="183.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#e08e0b" text-anchor="end" >A</text>
+<rect x="932" y="160.0" width="233.0" height="32.0" rx="3" fill="#e08e0b" fill-opacity="1.0"/>
+<text x="1171.0" y="183.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >1378 (33.9%)</text>
+<text x="922.0" y="223.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#e08e0b" text-anchor="end" >A1</text>
+<rect x="932" y="200.0" width="2.0" height="32.0" rx="3" fill="#e08e0b" fill-opacity="0.68"/>
+<text x="940.0" y="223.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >1 (0.0%)</text>
+<text x="922.0" y="263.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#e08e0b" text-anchor="end" >A2</text>
+<rect x="932" y="240.0" width="36.7" height="32.0" rx="3" fill="#e08e0b" fill-opacity="0.68"/>
+<text x="974.7" y="263.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >217 (5.3%)</text>
+<text x="922.0" y="303.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="end" >B</text>
+<rect x="932" y="280.0" width="195.1" height="32.0" rx="3" fill="#2563eb" fill-opacity="1.0"/>
+<text x="1133.1" y="303.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >1154 (28.4%)</text>
+<text x="922.0" y="343.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end" >B1</text>
+<rect x="932" y="320.0" width="69.7" height="32.0" rx="3" fill="#2563eb" fill-opacity="0.68"/>
+<text x="1007.7" y="343.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >412 (10.1%)</text>
+<text x="922.0" y="383.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end" >B2</text>
+<rect x="932" y="360.0" width="38.6" height="32.0" rx="3" fill="#2563eb" fill-opacity="0.68"/>
+<text x="976.6" y="383.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >228 (5.6%)</text>
+<text x="922.0" y="423.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#059669" text-anchor="end" >C</text>
+<rect x="932" y="400.0" width="60.7" height="32.0" rx="3" fill="#059669" fill-opacity="1.0"/>
+<text x="998.7" y="423.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >359 (8.8%)</text>
+<text x="922.0" y="463.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#059669" text-anchor="end" >C1</text>
+<rect x="932" y="440.0" width="22.0" height="32.0" rx="3" fill="#059669" fill-opacity="0.68"/>
+<text x="960.0" y="463.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >130 (3.2%)</text>
+<text x="922.0" y="503.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#059669" text-anchor="end" >C2</text>
+<rect x="932" y="480.0" width="31.3" height="32.0" rx="3" fill="#059669" fill-opacity="0.68"/>
+<text x="969.3" y="503.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start" >185 (4.6%)</text>
+<rect x="886" y="524" width="12" height="12" rx="2" fill="#e08e0b"/>
+<text x="903.0" y="534.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >A-tasemed</text>
+<rect x="980" y="524" width="12" height="12" rx="2" fill="#2563eb"/>
+<text x="997.0" y="534.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >B-tasemed</text>
+<rect x="1074" y="524" width="12" height="12" rx="2" fill="#059669"/>
+<text x="1091.0" y="534.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >C-tasemed (heledam = alatase)</text>
+<line x1="32" y1="586" x2="1248" y2="586" stroke="#e2e8f0" stroke-width="1"/>
+<text x="32.0" y="606.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start" >Allikas: dokmeta.txt (N = 12 724). Paneelis C on koos nii üldkategooriad (A, B, C; 71.1% kehtivatest) kui alatasemed (A1–C2; 28.9%).</text>
+</svg>
